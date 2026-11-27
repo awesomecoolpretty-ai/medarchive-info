@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Медархив — семейный медицинский архив</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<nav><a href="index.html">Главная</a><a href="privacy.html">Конфиденциальность</a><a href="terms.html">Условия</a></nav>
+<h1>Медархив</h1>
+<p class="muted">Medarchive — a private family medical archive</p>
+
+<p>Медархив — частный Telegram-бот для одной семьи. Он помогает хранить медицинские
+заключения и анализы членов семьи и быстро находить их на приёме у врача.</p>
+
+<h2>Что делает приложение</h2>
+<ul>
+  <li>Принимает фото и PDF медицинских документов от членов семьи в Telegram.</li>
+  <li>Сохраняет их в папку «Медархив» на личном Google Диске владельца.</li>
+  <li>Распознаёт документ и записывает краткую опись в Google Таблицу владельца.</li>
+  <li>По запросу находит нужные документы и присылает ссылки на них.</li>
+</ul>
+
+<h2>Кто может пользоваться</h2>
+<p>Приложение не публичное. Им пользуется только одна семья: бот отвечает исключительно
+людям из заранее заданного списка.</p>
+
+<h2>Доступ к Google Диску</h2>
+<p>Приложение запрашивает только ограниченный доступ <code>drive.file</code>: оно видит
+и изменяет лишь те файлы и папки, которые создало само. Остальное содержимое Диска ему недоступно.</p>
+
+<h2>About (English)</h2>
+<p>Medarchive is a private Telegram bot used by a single family to store and find their own
+medical documents in the owner's Google Drive. It requests only the <code>drive.file</code> scope
+and can access only files it has created. It is not offered to the public.</p>
+
+<p class="muted">Контакт / Contact: awesomecoolpretty@gmail.com</p>
+</body>
+</html>
